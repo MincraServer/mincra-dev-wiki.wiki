@@ -5,6 +5,10 @@
 * develop: 開発ブランチ. ここからfeatureブランチを作成/マージを行う.  
 * main: メインブランチ. developからmainブランチにマージする. 安定バージョンはここに. サーバーを公開するまではあまり意味がない.  
 
+## ブランチの分け方備忘録
+`git branch <ブランチ名>`
+`git branch checkout <ブランチ名>`
+
 # コミットメッセージについて
 コミットメッセージのprefixに [ADD], [Modify], [Fix], [Remove], [Refactor] などを付ける. これ以外のprefixを使用しても可.  
 メッセージは日本語.  
