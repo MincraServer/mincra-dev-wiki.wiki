@@ -5,6 +5,13 @@
 * develop: 開発ブランチ. ここからfeatureブランチを作成/マージを行う.  
 * main: メインブランチ. developからmainブランチにマージする. 安定バージョンはここに. サーバーを公開するまではあまり意味がない.  
 
+mincra-debug-serverの場合,   
+* main -> paper-1.19.3  
+* develop -> paper-1.19.3/develop  
+* feature/<feature名> -> paper-1.19.3/feature/<feature名>  
+
+とする.  
+
 ## ブランチの分け方備忘録
 `git branch <ブランチ名>`
 `git branch checkout <ブランチ名>`
